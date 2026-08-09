@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Huhn – professionelle Fleischatlas-Silhouette">
+<rect width="1000" height="620" fill="#fbf7f1"/>
+<!-- Mature hen side-profile: broad breast, distinct neck/head, comb and layered tail feathers. -->
+<path d="M244 253
+ C296 205 369 181 451 183 C523 185 580 202 623 232
+ C650 251 671 277 684 308
+ C697 340 700 376 686 410
+ C670 448 635 474 584 487
+ C531 500 461 500 397 490 C333 480 281 458 248 427
+ C217 398 203 362 207 326 C210 298 222 274 244 253
+ Z" fill="#4b4844" stroke="#282623" stroke-width="4.5"/>
+<!-- tail feathers -->
+<path d="M251 259 C217 226 178 198 135 188 C154 214 178 237 205 252 C168 235 134 231 102 239 C130 263 160 280 194 288 C157 284 126 292 96 310 C140 319 179 320 220 307 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5" stroke-linejoin="round"/>
+<!-- neck + head -->
+<path d="M613 238 C626 205 637 174 660 146 C680 122 707 111 732 117 C759 123 779 145 782 172 C785 194 777 215 762 233 C785 236 805 248 819 267 L791 281 C787 306 773 327 752 342 L699 314 C676 279 648 253 613 238 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5" stroke-linejoin="round"/>
+<!-- comb -->
+<path d="M668 141 C665 118 673 96 690 81 C696 101 704 111 718 113 C718 93 730 77 747 71 C749 92 757 105 770 112 C779 97 793 90 808 92 C800 115 786 133 765 147 Z" fill="#4b4844" stroke="#282623" stroke-width="4"/>
+<!-- beak + wattle -->
+<path d="M816 262 L864 279 L817 297 Z" fill="#4b4844" stroke="#282623" stroke-width="4"/>
+<path d="M769 316 C786 318 792 331 784 344 C776 353 765 349 761 337 Z" fill="#4b4844" stroke="#282623" stroke-width="3.5"/>
+<!-- subtle wing mass -->
+<path d="M328 278 C379 249 446 246 502 269 C491 319 456 352 412 357 C372 361 340 344 322 314 Z" fill="#56524d" stroke="#282623" stroke-width="3.5"/>
+<!-- legs -->
+<path d="M470 481 C491 477 511 478 530 483 C537 505 537 526 529 546 L514 565 L491 565 L499 536 C495 514 485 496 470 481 Z" fill="#4b4844" stroke="#282623" stroke-width="4"/>
+<path d="M570 487 C589 482 608 476 625 465 C639 485 647 508 648 528 L638 551 L616 551 L618 527 C607 507 592 494 570 487 Z" fill="#4b4844" stroke="#282623" stroke-width="4"/>
+<g fill="none" stroke="#282623" stroke-width="5" stroke-linecap="round">
+ <path d="M505 563 L499 582 M499 582 L478 595 M499 582 L503 601 M499 582 L523 594"/>
+ <path d="M627 550 L630 575 M630 575 L610 590 M630 575 L634 597 M630 575 L653 590"/>
+</g>
+<g fill="none" stroke="#f5eee7" stroke-width="4" opacity=".9" stroke-linecap="round">
+ <path d="M290 217 C305 270 303 331 291 404"/>
+ <path d="M444 183 C451 247 448 327 437 420"/>
+ <path d="M590 214 C581 274 585 343 601 430"/>
+ <path d="M292 383 C378 411 486 416 601 396"/>
+ <path d="M484 477 C500 495 508 514 510 535"/>
+</g>
+</svg>

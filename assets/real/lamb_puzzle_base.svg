@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Lamm – professionelle Fleischatlas-Silhouette">
+<rect width="1000" height="620" fill="#fbf7f1"/>
+<!-- Lean lamb side profile, intentionally closer to butcher-cut reference charts than icon/cartoon art. -->
+<path d="M250 197
+ C330 169 435 158 545 164 C650 170 735 190 788 222
+ C820 241 837 270 839 304 C842 344 827 382 799 408
+ C781 425 756 438 724 447 L724 511 L716 558 L760 558 L758 523 L771 435
+ C748 443 723 449 695 452 C619 461 532 461 449 456 C373 452 309 442 265 424
+ L260 502 L252 559 L296 559 L294 520 L306 436
+ C285 429 264 420 246 409 L241 504 L233 559 L277 559 L275 519 L286 429
+ C252 414 226 394 211 368 C195 342 190 311 194 282 C197 258 205 237 218 219
+ C199 207 178 203 158 207 L147 191 L123 202 L135 220
+ C116 228 102 239 90 252 L61 253 C44 254 33 263 34 275 C35 286 49 292 65 291 L98 289
+ C112 300 130 304 147 302 C163 300 177 294 188 284
+ C189 308 195 333 207 354 C197 331 193 304 195 279 C186 267 181 254 182 241 C183 221 194 204 211 195 C223 188 236 188 250 197 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5" stroke-linejoin="round"/>
+<!-- ear -->
+<path d="M170 204 C147 193 133 178 129 160 C151 162 171 169 190 184 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5"/>
+<!-- short tail -->
+<path d="M790 229 C817 215 842 216 861 232 C838 243 819 257 803 273 Z" fill="#4b4844" stroke="#282623" stroke-width="4"/>
+<g fill="none" stroke="#f5eee7" stroke-width="4" opacity=".9" stroke-linecap="round">
+ <path d="M237 209 C251 263 249 323 236 382"/>
+ <path d="M373 163 C380 238 377 327 366 430"/>
+ <path d="M549 166 C544 241 548 329 563 451"/>
+ <path d="M692 181 C683 248 688 332 709 444"/>
+ <path d="M237 357 C330 385 438 393 564 378"/>
+ <path d="M367 347 C427 370 498 374 563 356"/>
+ <path d="M716 478 L759 480"/>
+</g>
+</svg>

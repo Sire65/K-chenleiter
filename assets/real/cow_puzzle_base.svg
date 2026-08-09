@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Rind – professionelle Fleischatlas-Silhouette">
+<rect width="1000" height="620" fill="#fbf7f1"/>
+<!-- Side-profile butcher-chart silhouette: elongated back, deep brisket, distinct hindquarter, natural head/legs. -->
+<path d="M246 176
+ C330 151 452 143 572 149 C676 154 757 166 814 194
+ C837 205 851 223 857 246 C866 279 862 327 850 365
+ C842 389 827 408 805 424
+ C814 452 819 482 821 511 L816 551 L865 552 L858 513
+ C858 474 855 439 845 404 C826 416 805 426 782 434
+ C760 441 739 446 714 449 L713 506 L704 556 L755 556 L752 518 L762 446
+ C677 457 586 462 490 458 C402 455 331 445 278 427
+ L268 500 L258 553 L309 553 L307 516 L320 439
+ C295 432 272 423 251 410 L245 505 L235 553 L285 553 L283 516 L296 422
+ C263 408 237 390 220 366 C202 340 195 310 199 279
+ C202 257 209 237 220 220
+ C201 207 179 202 157 204 L145 186 L118 197 L132 219
+ C113 226 97 237 84 250 L54 251 C37 252 25 261 26 274
+ C28 286 43 292 60 291 L94 289 C110 301 130 305 149 302
+ C166 300 179 294 190 285 C191 318 200 348 220 366
+ C220 366 220 366 220 366
+ C205 344 198 317 199 290 C188 281 180 267 180 252
+ C180 228 192 207 211 195 C221 187 232 181 246 176 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5" stroke-linejoin="round"/>
+<!-- natural ear + horns -->
+<path d="M170 204 C149 191 136 175 133 156 C154 158 174 166 191 181 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5"/>
+<path d="M176 190 C167 164 173 139 194 120 C198 143 194 164 186 188 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5"/>
+<path d="M189 188 C202 159 223 142 248 136 C235 158 218 178 198 194 Z" fill="#4b4844" stroke="#282623" stroke-width="4.5"/>
+<!-- tail -->
+<path d="M844 221 C886 199 925 207 948 235 C917 236 891 250 871 277 C872 322 882 367 902 409" fill="none" stroke="#282623" stroke-width="5" stroke-linecap="round"/>
+<path d="M900 406 l22 31 -34 -10 z" fill="#4b4844" stroke="#282623" stroke-width="3.5"/>
+<!-- butcher-cut boundaries, subtle and anatomical -->
+<g fill="none" stroke="#f5eee7" stroke-width="4" opacity=".9" stroke-linecap="round">
+ <path d="M228 205 C244 257 245 318 232 377"/>
+ <path d="M365 154 C373 232 371 324 359 437"/>
+ <path d="M548 149 C544 227 548 326 564 452"/>
+ <path d="M700 159 C690 236 696 334 719 447"/>
+ <path d="M235 354 C332 386 442 395 566 379"/>
+ <path d="M361 343 C424 367 497 372 565 355"/>
+ <path d="M719 347 C765 359 807 351 840 329"/>
+ <path d="M244 475 L296 478"/><path d="M708 478 L757 480"/>
+</g>
+</svg>
